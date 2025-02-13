@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine untuk Hasianku</title>
+    <link rel="stylesheet" href="next.css">
+</head>
+<body>
+    <audio id="valentineMusic" autoplay loop>
+        <source src="audio-back.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+    
+    <div class="love-container"></div>
+    <div class="container">
+        <h1>Selamat Hari Valentine, Damayku!</h1>
+        <p>Hari ini adalah hari yang istimewa, hari di mana aku ingin mengungkapkan betapa berartinya dirimu bagiku. Bersamamu, aku selalu merasa bahagia, seakan dunia ini lebih indah dan penuh warna.</p>
+        <div class="image-container">
+            <img src="img/gambar1.jpg" alt="Valentine 1">
+        </div>
+        <p>Aku sangat senang bisa berada di sisimu, meskipun waktu yang kita miliki bersama terasa begitu singkat. Setiap detik yang kita lalui adalah kenangan berharga yang akan selalu kusimpan dalam hati.</p>
+        <div class="image-container">
+            <img src="img/gambar2.jpg" alt="Valentine 2">
+        </div>
+        <p>Aku tahu bahwa sebentar lagi kita akan lebih jarang bertemu, dan itu bukan hal yang mudah bagiku. Namun, meskipun jarak memisahkan kita, hatiku akan selalu bersamamu.</p>
+        <div class="image-container">
+            <img src="img/gambar3.jpg" alt="Valentine 3">
+        </div>
+        <p>Jangan pernah ragu bahwa aku selalu menyayangimu. Aku berharap kebahagiaan selalu menyertai langkahmu, ke mana pun kamu pergi.</p>
+        <div class="image-container">
+            <img src="img/gambar4.jpg" alt="Valentine 4">
+        </div>
+        <p><strong>I love you, hasianku.</strong> Terima kasih telah menjadi bagian dari hidupku. Selamat Hari Valentine! ❤️</p>
+        <div class="image-container">
+            <img src="img/gambar5.jpg" alt="Valentine 5">
+        </div>
+        <div class="footer">Selamanya aku mencintaimu ❤️</div>
+    </div>
+    <script>
+        function createLove() {
+            const love = document.createElement("div");
+            love.classList.add("love");
+            love.innerHTML = "❤️";
+            love.style.left = Math.random() * 100 + "vw";
+            love.style.animationDuration = Math.random() * 3 + 2 + "s";
+            document.querySelector(".love-container").appendChild(love);
+            setTimeout(() => { love.remove(); }, 5000);
+        }
+        setInterval(createLove, 300);
+    </script>
+</body>
+</html>
